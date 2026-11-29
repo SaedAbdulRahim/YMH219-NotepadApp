@@ -45,7 +45,7 @@
             lstNotlar.FormattingEnabled = true;
             lstNotlar.Location = new Point(12, 12);
             lstNotlar.Name = "lstNotlar";
-            lstNotlar.Size = new Size(128, 364);
+            lstNotlar.Size = new Size(128, 384);
             lstNotlar.TabIndex = 0;
             lstNotlar.SelectedIndexChanged += lstNotlar_SelectedIndexChanged;
             // 
