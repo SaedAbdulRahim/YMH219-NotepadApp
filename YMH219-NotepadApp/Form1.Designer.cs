@@ -85,7 +85,7 @@
             // lblTarihler
             // 
             lblTarihler.AutoSize = true;
-            lblTarihler.Location = new Point(202, 386);
+            lblTarihler.Location = new Point(202, 383);
             lblTarihler.Name = "lblTarihler";
             lblTarihler.Size = new Size(53, 20);
             lblTarihler.TabIndex = 5;
