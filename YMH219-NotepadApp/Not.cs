@@ -15,7 +15,7 @@ namespace YMH219_NotepadApp
 
         public override string ToString()
         {
-            return $"Başlık: {Baslik}, Düzenleme Tarihi: {DuzenlemeTarihi}";
+            return $"{Baslik}";
         }
     }
 }
