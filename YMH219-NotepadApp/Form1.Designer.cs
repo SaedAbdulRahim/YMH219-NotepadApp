@@ -146,6 +146,7 @@
             Controls.Add(txtBaslik);
             Controls.Add(label1);
             Controls.Add(lstNotlar);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
             Name = "Form1";
             Text = "Not Defteri";
             Load += Form1_Load;
